@@ -1,0 +1,32 @@
+# Local backups (not part of the reproducible source tree)
+/backup/
+
+# Build outputs
+/build/
+/build-*/
+/.pio/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local editor / operating-system files
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local credentials (none required by the current firmware)
+.env
+.env.*
+!.env.example
